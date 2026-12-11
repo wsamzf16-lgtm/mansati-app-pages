@@ -1,7 +1,7 @@
 /* منصتي — service worker بسيط للعمل بدون إنترنت بعد أول زيارة
    ملاحظة مهمة: لا نتدخل أبداً في طلبات الـ API أو أي نطاق خارجي،
    حتى لا تُخزَّن ردود مثل 401 الخاصة بالزائر وتُقدَّم لاحقاً للمستخدم المسجّل. */
-var CACHE = 'mansati-v4';
+var CACHE = 'mansati-v5';
 
 self.addEventListener('install', function(e){
   e.waitUntil(
